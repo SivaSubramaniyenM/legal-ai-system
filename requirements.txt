@@ -1,0 +1,11 @@
+anthropic
+fastapi
+uvicorn[standard]
+pdfplumber
+pdf2image
+pytesseract
+Pillow
+sentence-transformers
+chromadb
+python-dotenv
+reportlab
